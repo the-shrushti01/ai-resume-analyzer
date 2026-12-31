@@ -54,6 +54,12 @@ ai-resume-analyzer/
 └── README.md
 ```
 
+## 🚀 Project Preview
+
+<img width="1552" height="797" alt="Screenshot 2026-12-31 234140" src="https://github.com/user-attachments/assets/49b70c52-7911-44ef-a11d-761ded24d708" />
+
+
+
 
 
 ## Requirements
