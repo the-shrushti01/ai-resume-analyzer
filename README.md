@@ -54,6 +54,8 @@ ai-resume-analyzer/
 └── README.md
 ```
 
+
+
 ## Requirements
 
 - JDK 17 or later
